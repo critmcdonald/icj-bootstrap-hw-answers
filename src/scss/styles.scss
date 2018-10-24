@@ -1,8 +1,8 @@
-// import bootstrap
-@import "../../node_modules/bootstrap/scss/bootstrap";
+// bootstrap variable overrides
+$secondary: #bbb;
 
-// set project variables
-$secondary: $gray-300;
+// import bootstrap
+@import "node_modules/bootstrap/scss/bootstrap";
 
 // import partials
 @import "header";
@@ -14,17 +14,10 @@ h1, h2 {
   font-family: 'Gloria Hallelujah', cursive;
 }
 
-h1 {
-  margin-bottom: 1.2rem;
-}
 img {
   margin-bottom: 8px;
 }
 
 .left-rail {
   border-right: 1px $secondary solid;
-}
-
-.jumbotron, article {
-  margin-bottom: 30px;
 }
