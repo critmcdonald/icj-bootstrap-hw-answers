@@ -1,0 +1,30 @@
+// import bootstrap
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+// set project variables
+$secondary: $gray-300;
+
+// import partials
+@import "header";
+@import "nav";
+@import "article";
+@import "footer";
+
+h1, h2 {
+  font-family: 'Gloria Hallelujah', cursive;
+}
+
+h1 {
+  margin-bottom: 1.2rem;
+}
+img {
+  margin-bottom: 8px;
+}
+
+.left-rail {
+  border-right: 1px $secondary solid;
+}
+
+.jumbotron, article {
+  margin-bottom: 30px;
+}
