@@ -1,5 +1,12 @@
-// bootstrap variable overrides
-$secondary: #bbb;
+// Variable Overrides 
+
+// Examples:
+// $body-bg: black;
+// $body-color: white;
+// $link-hover-color: grey;
+// $font-family-sans-serif: "Helvetica Neue";
+
+$secondary: #64ada0;
 
 // import bootstrap
 @import "node_modules/bootstrap/scss/bootstrap";
@@ -9,13 +16,8 @@ $secondary: #bbb;
 @import "nav";
 @import "article";
 @import "footer";
-
-h1, h2 {
-  font-family: 'Gloria Hallelujah', cursive;
-}
-
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Raleway&display=swap');
 img {
   margin-bottom: 8px;
 }
 
-// @media 
