@@ -1,62 +1,86 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-  <head>
-    <title>Pirate Cove: Ship's log</title>
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="https://fonts.googleapis.com/css?family=Gloria+Hallelujah" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-  </head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pirate Cove: Ship's log</title>
+  <link rel="stylesheet" href="css/styles.css">
 
-  <body>
-    <!-- Content starts here -->
-    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
-      <a class="navbar-brand" href="#">Pirate Cove</a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+</head>
+
+<body>
+<!-- Content starts here -->
+<div class="container">
+  <!-- navbar found at discussion of "Dropdown menus" -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Pirate Cove</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
         <ul class="navbar-nav">
+          <!-- Set home href to index.html -->
           <li class="nav-item">
-            <a class="nav-link active" href="#">Oct. 18</a>
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="log-2018-10-19.html">Oct. 19</a>
+            <a class="nav-link" href="article.html">Article</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="photos.html">Photos</a>
           </li>
         </ul>
-      </div>  
-    </nav>
-
-    <div class="jumbotron text-center">
-      <h1>The Ship's Log (changed)</h1>
-      <p>A diary by Capt. Crit ‘Red Beard‘ McGillicutty</p> 
+      </div>
     </div>
-    <article class="container">
-      <div class="row">
-        <div class="col-sm-4 left-rail border-right">
-          <img src="img/pirate.jpg" alt="pirate character" class="img-fluid">
-          <p class="byline">By Crit McGillicutty<br>
-          <span>Island Breeze Tribune</span></p>
-        </div>
-        <div class="col-sm-8">
-          <h2>It was a dark and stormy night</h2>
-          <h5>Captain's log, Oct. 18, 2018</h5>
-          <p>Interloper crimp spanker Barbary Coast splice the main brace bilged on her anchor black spot chandler trysail salmagundi. Brigantine fire ship scallywag log squiffy bowsprit lateen sail American Main cog smartly. Dance the hempen jig bilge log galleon pirate yard list Barbary Coast Corsair run a rig.</p>
-          <p>Broadside yard bilge rat coxswain ye lugsail dance the hempen jig bilged on her anchor sheet spyglass. Capstan chase guns Privateer maroon haul wind Nelsons folly rum starboard shrouds killick. Weigh anchor quarterdeck ahoy mizzen killick grog driver spike list Nelsons folly.</p>
-          <p>Aye holystone bilged on her anchor booty topsail Pirate Round Letter of Marque pressgang pillage hogshead. Heave to rigging scuttle bilged on her anchor black spot spirits hempen halter lanyard sloop loaded to the gunwalls. Hands shrouds holystone belay gaff walk the plank lugsail jury mast gibbet Brethren of the Coast.</p>
-          <p>Galleon weigh anchor log wherry quarterdeck pinnace careen loot fluke brigantine. Jib crack Jennys tea cup capstan wench hang the jib haul wind deadlights long boat hogshead league. Swab clipper bucko jury mast bilge rat yardarm coxswain tender hail-shot spirits.</p>
-          <p>Weigh anchor run a shot across the bow warp bring a spring upon her cable wench sheet hands deadlights reef sails strike colors. Transom come about clap of thunder lad blow the man down lee pink maroon grapple mizzenmast. Log dead men tell no tales skysail fore Jack Tar gaff gun lass hang the jib landlubber or just lubber.</p>
-          <p>Belaying pin hearties ahoy loaded to the gunwalls gunwalls dead men tell no tales quarter clap of thunder grapple to go on account. Prow galleon chase squiffy loot bowsprit wench maroon run a rig gangway. Squiffy trysail schooner avast hornswaggle plunder chantey loot Sail ho Nelsons folly.</p>
+  </nav>
+
+  <div id="jumbo" class="p-5 mb-4 bg-light">
+    <div class="py-4">
+      <h1 class="display-5">Ship's Log</h1>
+      <p>A diary by Capt. Crit 'Red Beard' McGillicutty</p>
+    </div>
+  </div>
+
+  <section class="mb-4">
+    <h1>Thar be monsters in the sea</h1>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card">
+          <img src="img/kraken01.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Name this Kraken!</h5>
+            <p class="card-text"> It was a foul sight, an obscene growth from the dark places of the world, where incessant hunger is the driving force.</p>
+          </div>
         </div>
       </div>
-    </article>
-      
-      <div class="container-fluid footer text-center" style="margin-bottom:0">
-        <p>A class project by Christian McDonald</p>
+      <div class="col">
+        <div class="card">
+          <img src="img/kraken02.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Name this Kraken!</h5>
+            <p class="card-text">Be not afraid of whirlpools, of strong winds, and murky waves. Fear the creature that dwells in the darkest depths, the ice-shackled Kraken, that threatens to surface and your soul to keep.</p>
+          </div>
+        </div>
       </div>
-    <!-- Closing scripts here -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-  </body>
+      <div class="col">
+        <div class="card">
+          <img src="img/kraken03.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Name this Kraken!</h5>
+            <p class="card-text">Look: the kraken of your idiocy. Yes, there it is, moving darkly beneath the water.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="py-3">
+      <span>Site by Kraken Industries</span>
+  </footer>
+</div>
+
+  <!-- Closing scripts here -->
+<script src="js/bootstrap.bundle.js"></script>
+</body>
 </html>
